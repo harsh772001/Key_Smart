@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Key Smart - Smart Keychain</title>
+
+  <!-- THREE.JS CORE -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- STL LOADER -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/STLLoader.js"></script>
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: linear-gradient(135deg, #e8ecf3, #f7f9fc); }
+    header { background: #222; color: #fff; padding: 20px; text-align: center; font-size: 1.6rem; }
+    nav { display: flex; background: #333; flex-wrap: wrap; }
+    nav button { flex: 1; padding: 15px; border: none; color: #fff; background: #333; cursor: pointer; font-size: 1rem; }
+    nav button:hover { background: #444; }
+    .tab { display: none; padding: 20px; }
+    .active { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Key Smart - Innovative Multipurpose Smart Keychain</h1>
+  </header>
+
+  <nav>
+    <button onclick="openTab('home')">Home</button>
+    <button onclick="openTab('features')">Features</button>
+    <button onclick="openTab('designStructures')">Design Structures</button>
+    <button onclick="openTab('selectionMatrix')">Selection Matrix</button>
+    <button onclick="openTab('materialSelection')">Material Selection</button>
+    <button onclick="openTab('logoSelection')">Logo Selection</button>
+    <button onclick="openTab('ppt')">Project PPT</button>
+  </nav>
+
+  <!-- HOME (formerly Design Structure) -->
+  <section id="home" class="tab active" style="padding:40px 5%;">
+    <div style="display:flex; align-items:center; justify-content:center; gap:50px; width:100%; max-width:1600px; margin:auto;">
+
+      <!-- LEFT PANEL: 3D MODEL VIEWER -->
+      <div style="flex:1; min-height:500px; background:#000; border-radius:18px; box-shadow:0 6px 25px rgba(0,0,0,0.3); overflow:hidden; padding:20px;">
+        <h2 style="font-size:1.6rem; margin:0 0 10px 0; color:#fff; font-weight:600;">3D CAD Design</h2>
+        <div id="viewer" style="height:420px; width:100%;"></div>
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div style="flex:1; padding:35px; background:white; border-radius:20px; box-shadow:0 6px 25px rgba(0,0,0,0.15);">
+        <h1 style="font-size:2.5rem; line-height:1.2; color:#1e3a8a; margin:0 0 20px 0; font-weight:800;">
+          KEY SMART – AN<br>INNOVATIVE<br>MULTI-PURPOSE<br>KEYCHAIN
+        </h1>
+        <ul style="margin-top:10px; font-size:1.2rem; color:#333; line-height:1.6; padding-left:20px;">
+          <li><strong>Course:</strong> IE 406/506 Computer Integrated Manufacturing (CIM)</li>
+          <li><strong>Group 2:</strong><br>1.Juan Carlos Lobo Schirru<br>2.Harshvardhan Gaikwad<br>3.Trebor</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="tab">
+  <h2>Key Smart Features</h2>
+  <ul style="font-size:1.2rem; line-height:1.7;">
+    <li>The KeySmart combines four useful tools: a flashlight, foldable knife, USB-C charger, and a digital clock.</li>
+    <li>The case is made of hard anodized aluminum for durability and a premium look, while the knife and screws are stainless steel.</li>
+    <li>The USB-C charging component uses ABS and copper, providing resistance, lightweight construction, and efficient power delivery for small devices.</li>
+    <li>A digital clock built into the side of the case displays the current time, adding daily practicality.</li>
+    <li>The design features blue and grey colors—matching the University at Buffalo branding—making it ideal for sale in the UB bookstore.</li>
+    <li>Estimated manufacturing cost: <strong>$5.73 per unit</strong>, keeping it affordable for large-scale production.</li>
+  </ul>
+</section>
+
+
+  <!-- DESIGN STRUCTURES (formerly Functionalities) -->
+  <section id="designStructures" class="tab">
+  <h2 style="font-size:2rem; margin-bottom:20px;">Design Structures</h2>
+
+  <p style="font-size:1.2rem; margin-bottom:20px;">
+    Below are the design structure images illustrating different stages and components of the KeySmart development process.
+  </p>
+
+  <!-- IMAGE GRID -->
+  <div style="
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+      padding:10px;
+  ">
+
+    <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image1.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 1">
+    </div>
+
+    <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image2.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 2">
+    </div>
+
+    <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image3.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 3">
+    </div>
+
+    <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image4.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 4">
+    </div>
+
+    <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image5.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 5">
+    </div>
+
+  <div style="background:#fff; padding:10px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15);">
+      <img src="image6.jpeg" style="width:100%; border-radius:10px;" alt="Design Image 5">
+    </div>
+  </div>
+</section>
+
+
+  <!-- NEW TAB: SELECTION MATRIX -->
+  <section id="selectionMatrix" class="tab">
+  <h2 style="font-size:2rem; margin-bottom:20px;">Selection Matrix</h2>
+
+  <p style="font-size:1.2rem; margin-bottom:20px;">
+    The following selection matrix compares different keychain design options based on weighted criteria.
+  </p>
+
+  <!-- FULL WIDTH MATRIX IMAGE -->
+  <div style="
+      width:100%;
+      max-width:1100px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 6px 25px rgba(0,0,0,0.15);
+    ">
+    <img 
+      src="/S_Matrix.png" 
+      alt="Selection Matrix"
+      style="width:100%; height:auto; border-radius:10px;"
+    >
+  </div>
+
+  <!-- SELECTION SUMMARY -->
+  <div style="max-width:900px; margin:30px auto 0 auto; font-size:1.2rem; line-height:1.7;">
+    <ul>
+      <li><strong>Final Selection:</strong> <br>
+        <strong>KeySmart – Multi-Purpose Survival Keychain</strong><br>
+        Selected for its <strong>high innovation, multifunctionality, and manufacturability</strong>, 
+        making it the most practical and valuable design option.
+      </li>
+    </ul>
+  </div>
+
+</section>
+
+
+  <!-- NEW TAB: MATERIAL SELECTION -->
+  <section id="materialSelection" class="tab">
+  <h2 style="font-size:2rem; margin-bottom:20px;">Material Selection</h2>
+
+  <p style="font-size:1.2rem; margin-bottom:20px;">
+    The table below summarizes the materials, processes, and reasoning used for each component of the KeySmart system.
+  </p>
+
+  <!-- MATERIAL SELECTION IMAGE -->
+  <div style="
+      width:100%;
+      max-width:1100px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 6px 25px rgba(0,0,0,0.15);
+    ">
+    <img 
+      src="M_Selection.png"
+      alt="Material Selection Table"
+      style="width:100%; height:auto; border-radius:10px;"
+    >
+  </div>
+
+  <!-- SUMMARY -->
+  <div style="max-width:900px; margin:30px auto 0 auto; font-size:1.2rem; line-height:1.7;">
+    <p>
+      <strong>Summary:</strong>  
+      The selected materials ensure durability, low weight, and efficient manufacturability while keeping costs low  
+      (approximately <strong>$5.73 per unit</strong>).  
+      This makes the <em>KeySmart</em> design practical, reliable, and ready for real-world production.
+    </p>
+  </div>
+
+</section>
+
+<section id="logoSelection" class="tab">
+  <h2 style="font-size:2rem; margin-bottom:20px;">Logo Selection</h2>
+
+  <p style="font-size:1.2rem; margin-bottom:20px;">
+    The following concepts were evaluated based on appearance, functionality, safety, complexity, cost, 
+    and market potential. The KeySmart final concept scored the highest overall.
+  </p>
+
+  <!-- LOGO SELECTION IMAGE -->
+  <div style="
+      width:100%;
+      max-width:1100px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 6px 25px rgba(0,0,0,0.15);
+    ">
+    <img 
+      src="Logo_Selection.jpg"
+      alt="Logo Selection Chart"
+      style="width:100%; height:auto; border-radius:10px;"
+    >
+  </div>
+
+  <!-- SUMMARY TEXT -->
+  <div style="max-width:900px; margin:30px auto 0 auto; font-size:1.2rem; line-height:1.7;">
+    <p>
+      <strong>Summary:</strong>  
+      Several branding and visual concepts were considered, including the Nike logo, Maple Leaf logo, 
+      sports-themed text, and geometric initials.  
+      The final selection — <strong>KeySmart</strong> — was chosen for its 
+      <strong>multifunctionality, modern appearance, and strong market appeal</strong>.
+    </p>
+  </div>
+</section>
+
+
+  <!-- PROJECT PPT -->
+  <section id="ppt" class="tab">
+  <h2>Project PPT</h2>
+  <p>View the project presentation below:</p>
+
+  <!-- EMBEDDED PPT VIEWER -->
+  <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRqc9330L9UQVxTDOiscAJDHW0ELgzM2inR595eEBUX4LFas8D2guHMLMRlFY4JyA/pubembed?start=false&loop=true&delayms=3000" frameborder="0" width="1280" height="749" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"
+          width="100%"
+          height="600px"
+          frameborder="0"
+          style="border:1px solid #ccc; border-radius:12px;">
+  </iframe>
+
+  <br><br>
+  <a href="project_presentation.pptx" download style="font-size:1.2rem;">
+    Download Project Presentation
+  </a>
+</section>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function openTab(tabName) {
+      document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+      document.getElementById(tabName).classList.add('active');
+    }
+
+    // THREE.JS SETUP
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(75, 1.5, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(600, 420);
+    renderer.setClearColor(0x000000);
+    document.getElementById('viewer').appendChild(renderer.domElement);
+
+    const light = new THREE.HemisphereLight(0xffffff, 0x444444, 1.2);
+    scene.add(light);
+
+    const loader = new THREE.STLLoader();
+    let mesh;
+
+    loader.load("Final_proyect_group_2.stl", function (geometry) {
+      const material = new THREE.MeshStandardMaterial({
+          color: 0x1e90ff,
+          metalness: 0.1,
+          roughness: 0.7
+      });
+
+      mesh = new THREE.Mesh(geometry, material);
+      geometry.center();
+
+      const box = new THREE.Box3().setFromObject(mesh);
+      const size = new THREE.Vector3();
+      box.getSize(size);
+      const maxDim = Math.max(size.x, size.y, size.z);
+      const scaleFactor = 1.5 / maxDim;
+      mesh.scale.set(scaleFactor, scaleFactor, scaleFactor);
+
+      mesh.rotation.x = Math.PI /2;
+      mesh.rotation.z = -Math.PI/2;
+      mesh.rotation.y = -Math.PI;
+
+      mesh.position.y = 0.4;
+      scene.add(mesh);
+    });
+
+    camera.position.set(0, 0.2, 1.2);
+
+    function animate() {
+      requestAnimationFrame(animate);
+      if (mesh) mesh.rotation.z += 0.01;
+      renderer.render(scene, camera);
+    }
+
+    animate();
+  </script>
+
+</body>
+</html>
